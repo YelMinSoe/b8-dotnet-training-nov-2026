@@ -1,17 +1,17 @@
-using System.Data;
-using Microsoft.Data.SqlClient;
+
+using Nov2026.ConsoleApp;
 
 
 
-SqlConnectionStringBuilder sqlConnectionStringBuilder = new SqlConnectionStringBuilder();
-sqlConnectionStringBuilder.DataSource = "localhost,1433"; // server name(address)
-sqlConnectionStringBuilder.InitialCatalog = "Nov2026Db";
-sqlConnectionStringBuilder.UserID = "sa";
-sqlConnectionStringBuilder.Password = "sasa@123";
-sqlConnectionStringBuilder.TrustServerCertificate = true;
+// SqlConnectionStringBuilder sqlConnectionStringBuilder = new SqlConnectionStringBuilder();
+// sqlConnectionStringBuilder.DataSource = "localhost,1433"; // server name(address)
+// sqlConnectionStringBuilder.InitialCatalog = "Nov2026Db";
+// sqlConnectionStringBuilder.UserID = "sa";
+// sqlConnectionStringBuilder.Password = "sasa@123";
+// sqlConnectionStringBuilder.TrustServerCertificate = true;
 
-SqlConnection sqlConnection = new SqlConnection(sqlConnectionStringBuilder.ConnectionString);
-sqlConnection.Open();
+// SqlConnection sqlConnection = new SqlConnection(sqlConnectionStringBuilder.ConnectionString);
+// sqlConnection.Open();
 
 #region Create
 // string query = @"INSERT INTO [dbo].[Tbl_Student]
@@ -101,3 +101,12 @@ sqlConnection.Open();
 
 // sqlConnection.Close();
 #endregion
+
+
+AdoDotNetService adoDotNetService = new AdoDotNetService();
+
+// adoDotNetService.Create();
+// adoDotNetService.Read();
+// adoDotNetService.Edit();
+// adoDotNetService.Update();
+// adoDotNetService.Delete();
