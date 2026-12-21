@@ -52,7 +52,7 @@ sqlConnection.Open();
 #endregion
 
 #region Read
-// SqlCommand cmd = new SqlCommand("select * from [dbo].[Tbl_Student]", sqlConnection);
+// SqlCommand cmd = new SqlCommand("select * from [dbo].[Tbl_Student] where DeleteFlag = 0", sqlConnection);
 // SqlDataAdapter sqlDataAdapter = new SqlDataAdapter(cmd);
 // DataTable dt = new DataTable();
 // sqlDataAdapter.Fill(dt);
@@ -91,4 +91,13 @@ sqlConnection.Open();
 // Console.WriteLine($"Address       : {dr["Address"]} ");
 // Console.WriteLine($"Date of birth : {dr["DateOfBirth"]} ");
 // Console.WriteLine($"Father's name : {dr["FatherName"]} ");
+#endregion
+
+#region  Delete
+// SqlCommand cmd = new SqlCommand("delete from [dbo].[Tbl_Student] where FatherName = 'U Lwin Oo' ", sqlConnection);
+// int result = cmd.ExecuteNonQuery();
+// string message = result > 0 ? "Deleted successfully" : "Deletion failed";
+// Console.WriteLine(message);
+
+// sqlConnection.Close();
 #endregion
