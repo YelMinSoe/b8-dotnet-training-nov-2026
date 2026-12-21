@@ -12,8 +12,9 @@ sqlConnectionStringBuilder.TrustServerCertificate = true;
 
 SqlConnection sqlConnection = new SqlConnection(sqlConnectionStringBuilder.ConnectionString);
 sqlConnection.Open();
+
 #region Create
-// string query = @"INSERT INTO [dbo].[Tbl_Student] 
+// string query = @"INSERT INTO [dbo].[Tbl_Student]
 //     (
 //         [StudentName],
 //         [Address],
@@ -29,12 +30,12 @@ sqlConnection.Open();
 //         [DeleteFlag]
 //     ) VALUES 
 //     (
-//         N'Mg Sithu Lwin',
+//         N'Aung Aung',
 //         N'No. 27, University Avenue, Bahan, Yangon',
 //          '2005-12-21',
 //          'Male',
 //          '09260556677',
-//          'sithulwin@example.com',
+//          'aungaung@example.com',
 //         N'U Lwin Oo',
 //           GETDATE(),
 //          'admin',
@@ -46,10 +47,12 @@ sqlConnection.Open();
 // int result = cmd.ExecuteNonQuery();
 // string message = result > 0 ? "Data inserted successfully." : "Data insertion failed.";
 // Console.WriteLine(message);
+// sqlConnection.Close();
+
 #endregion
 
 #region Read
-// SqlCommand cmd = new SqlCommand("select * from Tbl_Student", sqlConnection);
+// SqlCommand cmd = new SqlCommand("select * from [dbo].[Tbl_Student]", sqlConnection);
 // SqlDataAdapter sqlDataAdapter = new SqlDataAdapter(cmd);
 // DataTable dt = new DataTable();
 // sqlDataAdapter.Fill(dt);
@@ -63,5 +66,15 @@ sqlConnection.Open();
 // }
 #endregion
 
+#region Update
+// string query = @"UPDATE [dbo].[Tbl_Student]
+//                  SET StudentName = 'Aung Kyaw', FatherName = 'U Hla' 
+//                  WHERE StudentId =1004";
 
-sqlConnection.Close();
+// SqlCommand cmd = new SqlCommand(query, sqlConnection);
+// int result = cmd.ExecuteNonQuery();
+// string message = result > 0 ? "Data updated successfully" : "Data updating successfully";
+// Console.WriteLine(message);
+// sqlConnection.Close();
+#endregion
+
