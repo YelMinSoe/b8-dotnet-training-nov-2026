@@ -78,3 +78,17 @@ sqlConnection.Open();
 // sqlConnection.Close();
 #endregion
 
+#region Edit (Show previous date to update)
+// SqlCommand cmd = new SqlCommand("select * from [dbo].[Tbl_Student] WHERE StudentId = 1", sqlConnection);
+// SqlDataAdapter sqlDataAdapter = new SqlDataAdapter(cmd);
+// DataTable dt = new DataTable();
+// sqlDataAdapter.Fill(dt);
+
+// sqlConnection.Close();
+
+// DataRow dr = dt.Rows[0];
+// Console.WriteLine($"Name          :  {dr["StudentName"]}");
+// Console.WriteLine($"Address       : {dr["Address"]} ");
+// Console.WriteLine($"Date of birth : {dr["DateOfBirth"]} ");
+// Console.WriteLine($"Father's name : {dr["FatherName"]} ");
+#endregion
