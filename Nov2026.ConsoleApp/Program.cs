@@ -1,5 +1,6 @@
 
 using Nov2026.ConsoleApp;
+using Nov2026.ConsoleApp.Services;
 
 
 
@@ -110,3 +111,11 @@ AdoDotNetService adoDotNetService = new AdoDotNetService();
 // adoDotNetService.Edit();
 // adoDotNetService.Update();
 // adoDotNetService.Delete();
+
+DapperService dapperService = new DapperService();
+
+// dapperService.Read();
+// dapperService.Edit();
+// dapperService.Create();
+// dapperService.Update();
+// dapperService.Delete();
