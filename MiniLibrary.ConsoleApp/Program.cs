@@ -18,4 +18,12 @@ BookServices bookServices = new BookServices();
 
 // Authors
 AuthorService authorService = new AuthorService();
-authorService.Build();
+// authorService.Build();
+
+//Rental book
+RentalBookService rentalBookService = new RentalBookService();
+// rentalBookService.Build();
+// rentalBookService.Drop();
+// rentalBookService.Modify();
+// rentalBookService.GetAll();
+
