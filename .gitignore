@@ -11,6 +11,7 @@ Thumbs.db
 *.user
 *.suo
 .env
+MiniLibrary.sql
 
 # User-specific files
 *.rsuser
